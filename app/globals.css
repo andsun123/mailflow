@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #1a1a1a;
+  --bg2: #222222;
+  --bg3: #2a2a2a;
+  --border: #333333;
+  --text: #e8e8e8;
+  --text2: #999999;
+  --accent: #6366f1;
+}
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, 'Inter', sans-serif; }
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #444; border-radius: 2px; }
+
+.shortcut-badge {
+  @apply text-xs px-1.5 py-0.5 rounded bg-white/10 text-white/50 font-mono;
+}
